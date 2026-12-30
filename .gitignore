@@ -1,0 +1,4 @@
+auth-api/__pycache__/
+*.pyc
+.docker-public/*
+!.docker-public/config.json
